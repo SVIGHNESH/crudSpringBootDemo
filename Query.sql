@@ -1,0 +1,1 @@
+insert into student (id, age, deleted, email, name, roll_no, subject) values (1,20,false,'vighneshshukla00@gmail.com','Vighnesh','33','spring');
